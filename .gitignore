@@ -5,6 +5,11 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
+# Node / Vite build outputs
+web/node_modules/
+web/dist/
+.env
+
 # Temporary Excel files
 ~$*.xlsx
 ~$*.xls
