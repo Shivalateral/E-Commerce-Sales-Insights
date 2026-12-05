@@ -1,0 +1,3 @@
+Description: 
+
+Customer churn analysis is the process of identifying the reasons why customers stop using a product or service and predicting which customers are likely to leave in the future.

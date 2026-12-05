@@ -1,0 +1,15 @@
+# Python cache & environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Temporary Excel files
+~$*.xlsx
+~$*.xls
+
+# OS & IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
