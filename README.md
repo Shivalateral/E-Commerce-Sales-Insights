@@ -92,7 +92,7 @@ E-Commerce-Final/
 ## Dashboard Preview
 
 ### Power BI Dashboard
-![E-Commerce Sales Dashboard](output/Ecommerce%20Sales%20Dashboard.png)
+![Power BI Dashboard](output/PowerBI_Dashboard.jpg)
 
 ### Excel Dashboard
 ![Excel Dashboard](Solutions_done_by_KSR/Excel_dashboard.jpg)
